@@ -1,0 +1,125 @@
+:root {
+    --principal: #ffb74d;
+    --oscuro: rgb(102, 73, 31);
+    --claro: rgb(255, 226, 184);
+    --muy-claro: rgb(255, 246, 234);
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--muy-claro);
+    color: #333;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: var(--oscuro);
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+header a {
+    color: white;
+}
+
+main {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    background-color: white;
+    border: 1px solid var(--claro);
+}
+
+h2 {
+    margin-top: 0;
+    color: var(--oscuro);
+}
+
+input[type="color"] {
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.botones {
+    margin-top: 15px;
+}
+
+button {
+    padding: 8px 14px;
+    border: 1px solid var(--oscuro);
+    font-size: 14px;
+    color: white;
+    background-color: var(--oscuro);
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#resetear {
+    color: var(--oscuro);
+    background-color: white;
+}
+
+.elementos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 15px;
+}
+
+.elemento {
+    border: 1px solid #ccc;
+    background-color: var(--principal);
+}
+
+.elemento img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    box-sizing: border-box;
+    object-fit: contain;
+}
+
+.pie {
+    padding: 8px;
+    text-align: center;
+    background-color: white;
+}
+
+.nombre {
+    margin: 0 0 8px;
+    font-weight: bold;
+}
+
+.pie button {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.pie .borrar {
+    color: #333;
+    background-color: #eee;
+    border-color: #ccc;
+}
+
+footer {
+    padding: 15px;
+    text-align: center;
+    color: var(--oscuro);
+}

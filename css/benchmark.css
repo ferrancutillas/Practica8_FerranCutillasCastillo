@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f2f2f2;
+}
+
+nav {
+    padding: 12px 20px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+nav a {
+    color: #3949ab;
+}
+
+nav span {
+    float: right;
+    color: #777;
+}
+
+#zona {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+    min-height: 350px;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+}
+
+#icono {
+    font-size: 70px;
+}
+
+#titulo {
+    margin: 15px 0 10px;
+    font-size: 50px;
+}
+
+#texto {
+    margin: 0;
+    font-size: 18px;
+}
+
+.inicio,
+.resultado {
+    background-color: #3949ab;
+}
+
+.esperando {
+    background-color: #333;
+}
+
+.rojo {
+    background-color: #d32f2f;
+}
+
+.fallo {
+    background-color: #ef6c00;
+}
+
+.instrucciones {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.paso {
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    background-color: white;
+    border: 1px solid #ddd;
+}
+
+.paso h3 {
+    margin: 0 0 5px;
+    color: #3949ab;
+}
+
+.paso p {
+    margin: 0;
+}
+
+footer {
+    padding: 15px;
+    text-align: center;
+    color: #777;
+}

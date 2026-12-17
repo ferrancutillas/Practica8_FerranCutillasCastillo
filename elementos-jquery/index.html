@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutería de colores - jQuery</title>
+    <link rel="stylesheet" href="../css/elementos.css">
+</head>
+<body>
+    <header>
+        <a href="../index.html">&larr; Inicio</a>
+        <h1>Frutería de colores</h1>
+        <p>Gestión de elementos con jQuery</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Formulario</h2>
+            <form id="formulario">
+                <div>
+                    <label for="color">Selecciona un color:</label>
+                    <input type="color" id="color" value="#ffb74d">
+                </div>
+                <div class="botones">
+                    <button type="button" id="cambiarColor">Cambiar color de fondo</button>
+                    <button type="button" id="anadir">Añadir más elementos</button>
+                    <button type="button" id="resetear">Resetear</button>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Elementos</h2>
+            <div id="elementos" class="elementos"></div>
+        </section>
+    </main>
+
+    <footer>Práctica 8 - Ferran Cutillas Castillo</footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
